@@ -8,7 +8,7 @@
 * **Profiles reload**: you can reload the profiles directory, for example, when you add new external profile to directory.
 * **Profile Directory**: you choose the profiles directory path.
 
-![GitHub Logo2](../images/ProfileManager.png)
+![GitHub Logo2](https://github.com/wagiro/BurpBounty/blob/master/images/ProfileManager.png)
 
 
 
