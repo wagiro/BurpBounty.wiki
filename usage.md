@@ -16,6 +16,7 @@
 * You can add many payloads as you want.
 * Each payload of this secction will be sent at each entry point (Insertion points provided by the burp api).
 * You can link a payload to a txt file using the load button. When the txt file is updated, the payloads will be updated automatically.
+* You can use BurpCollaborator in your payloads through "{BC}" token:  ping -c 2 {BC}
 * You can choose if you want replace or append the payload for original request.
 * You can choose the space character encoding. By default is "+".
 * You can choos multiple Enocders. For example, if you want encode the string alert(1), many times (in descendent order):
