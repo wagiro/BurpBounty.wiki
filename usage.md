@@ -81,8 +81,11 @@ So, the vulnerabilities identified, from which you can make personalized improve
 ### Active Scan:
 
 * XSS reflected and Stored
+* Blind XSS
 * SQL Injection error based
+* Blind SQLi time based
 * XXE
+* SSRF
 * Command injection
 * Blind command injection
 * Open Redirect
