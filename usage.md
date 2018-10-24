@@ -20,7 +20,9 @@
 * Each payload of this section will be sent at each entry point (Insertion points provided by the burp api).
 * You can link a payload to a txt file using the load button. When the txt file is updated, the payloads will be updated automatically.
 * You can use BurpCollaborator in your payloads through "{BC}" token:  ping -c 2 {BC}
-* You can use Delay commands in your payloads, and then in grep options, you can specify the timeout delay.
+* You can use delay commands (like sleep, wait for delay, etc) in your payloads, and then in grep options, you can specify the timeout delay.
+
+### Payload Options:
 * You can replace any payload string with another. (for example FILE with /etc/passwd).
 * You can choose if you want replace or append the payload for original request.
 * You can choose the space character encoding. By default is "+".
