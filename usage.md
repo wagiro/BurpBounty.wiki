@@ -25,7 +25,7 @@
 ### Payload Options:
 * **Payload position**: You can choose if you want replace or append the payload for original request.
 * **String replace**: You can replace any payload string with another. (for example FILE with /etc/passwd).
-* **Space encode**:You can choose the space character encoding. By default is "+".
+* **Space encode**: You can choose the space character encoding. By default is "+".
 * **URL-Encode these characters**: You can put all characters that you want encode with URLEncode.
 * You can choose multiple encoders. For example, if you want encode the string alert(1), many times (in descendent order):
   1. **Plain text**: alert(1)
