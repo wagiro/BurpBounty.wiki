@@ -7,6 +7,9 @@
 * **Select Profile**: you can choose any profile, for modify it and save. 
 * **Profiles reload**: you can reload the profiles directory, for example, when you add new external profile to directory.
 * **Profile Directory**: you choose the profiles directory path.
+* **Name**: The profile name.
+* **Author**: The author of profile information (like twitter, email, etc)
+
 
 ![GitHub Logo2](https://github.com/wagiro/BurpBounty/blob/master/images/ProfileManager.png)
 
@@ -17,6 +20,8 @@
 * Each payload of this section will be sent at each entry point (Insertion points provided by the burp api).
 * You can link a payload to a txt file using the load button. When the txt file is updated, the payloads will be updated automatically.
 * You can use BurpCollaborator in your payloads through "{BC}" token:  ping -c 2 {BC}
+* You can use Delay commands in your payloads, and then in grep options, you can specify the timeout delay.
+* You can replace any payload string with another. (for example FILE with /etc/passwd).
 * You can choose if you want replace or append the payload for original request.
 * You can choose the space character encoding. By default is "+".
 * You can choose multiple encoders. For example, if you want encode the string alert(1), many times (in descendent order):
