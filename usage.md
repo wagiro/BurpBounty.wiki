@@ -1,4 +1,4 @@
-# BurpBounty 2.0 Usage:
+# BurpBounty Usage:
 
 ## Config section
 
