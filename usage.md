@@ -23,17 +23,16 @@
 * You can use delay commands (like sleep, wait for delay, etc) in your payloads, and then in grep options, you can specify the timeout delay.
 
 ### Payload Options:
-* You can replace any payload string with another. (for example FILE with /etc/passwd).
-* You can choose if you want replace or append the payload for original request.
-* You can choose the space character encoding. By default is "+".
+* **Payload position**: You can choose if you want replace or append the payload for original request.
+* **String replace**: You can replace any payload string with another. (for example FILE with /etc/passwd).
+* **Space encode**:You can choose the space character encoding. By default is "+".
+* **URL-Encode these characters**: You can put all characters that you want encode with URLEncode.
 * You can choose multiple encoders. For example, if you want encode the string alert(1), many times (in descendent order):
   1. **Plain text**: alert(1)
   2. **HTML-encode all characters**: &#x61\;&#x6c\;&#x65\;&#x72\;&#x74\;&#x28\;&#x31\;&#x29\;
   3. **URL-encode all characters**: %26%23%78%36%31%3b%26%23%78%36%63%3b%26%23%78%36%35%3b%26%23%78%37%32%3b%26%23%78%37%34%3b%26%23%78%32%38%3b%26%23%78%33%31%3b%26%23%78%32%39%3b
   
   4. **Base64-encode**: JTI2JTIzJTc4JTM2JTMxJTNiJTI2JTIzJTc4JTM2JTYzJTNiJTI2JTIzJTc4JTM2JTM1JTNiJTI2JTIzJTc4JTM3JTMyJTNiJTI2JTIzJTc4JTM3JTM0JTNiJTI2JTIzJTc4JTMyJTM4JTNiJTI2JTIzJTc4JTMzJTMxJTNiJTI2JTIzJTc4JTMyJTM5JTNi
-
-* If you choose "**URL-Encode these characters**" option, you can put all characters that you want encode with URL.
 
 
 
@@ -53,6 +52,7 @@
   * **Only in HTTP Headers**: Only match if it's in HTTP headers
   * **Content type** (or negative match): you can specify one or multiple (separated by comma) content type to search the string, regex or payload. For example: text/plain, text/html, ...
   * **Response Code** (or negative match): you can specify one or multiple (separated by comma) HTTP response code to find string, regex or payload. For example. 300, 302, 400, ...
+ * **Timeout =>**: You can specify the timeout for payload request, in seconds, up or equal to value.
 
 
 ## Redirections
