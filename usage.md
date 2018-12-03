@@ -18,8 +18,8 @@
 * **Save**: Save the profile.
 * **New Profile**: Create new profile.
 * **Name**: You can define the name of the profile.
-* * **Author**: You can put your twitter nickname.
-* * **Scanner**: Choose the scanner type for your profile.
+* **Author**: You can put your twitter nickname.
+* **Scanner**: Choose the scanner type for your profile.
 
 
 ### Payloads
