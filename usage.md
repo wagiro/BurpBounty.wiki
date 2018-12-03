@@ -181,9 +181,3 @@ So, the vulnerabilities identified, from which you can make personalized improve
 * Interesting params and values
 * In general any string or regular expression in the request.
 
-### For example videos please visit our youtube channel:
-
-* [YouTube](https://www.youtube.com/channel/UCSq4R2o9_nGIMHWZ4H98GkQ/videos)
-
-
-### Contributions and feature requests are welcome!
