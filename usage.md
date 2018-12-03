@@ -8,7 +8,7 @@
 * **Profiles Directory**: Choose the profiles directory path.
 * **Collaborator is off**: Start Burp Collaborator thread for interact with it through {BC} payloads. 
 
-
+<br/>
 
 ## Profiles Definition
 
