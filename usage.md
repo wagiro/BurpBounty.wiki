@@ -33,6 +33,7 @@
 * You can link a payload to a txt file using the load button. When the txt file is updated, the payloads will be updated automatically.
 
 <br/>
+
 ![GitHub Logo4](https://github.com/wagiro/BurpBounty/blob/master/images/4.png)
 
 * Choose if you want replace or append the payload for original request.
@@ -40,6 +41,7 @@
 * Choose the space character encoding. By default is "+".
 
 <br/>
+
 ![GitHub Logo5](https://github.com/wagiro/BurpBounty/blob/master/images/5.png)
 
 * You can choos multiple Enocders. For example, if you want encode the string alert(1), many times (in descendent order):
@@ -51,7 +53,7 @@
 
 * If you choose "**URL-Encode these characters**" option, you can put all characters that you want encode with URL.
 
-
+<br/>
 
 ### Grep
 
@@ -59,6 +61,7 @@
 
 * For each payload response, each string, regex or payload (depending of you choose) will be searched with the specific Grep Options.
 
+<br/>
 
 ![GitHub Logo7](https://github.com/wagiro/BurpBounty/blob/master/images/7.png)
 
@@ -69,6 +72,7 @@
 * **Timeout equal or more than**: You get an issue if the request delay your specified seconds or more.
 * **Content Length difference**: You get an issue if the request content length differs your specified bytes.
 
+<br/>
 
 ![GitHub Logo8](https://github.com/wagiro/BurpBounty/blob/master/images/8.png)
 
@@ -79,7 +83,7 @@
   * **Content type** (or negative match): you can specify one or multiple (separated by comma) content type to search the string, regex or payload. For example: text/plain, text/html, ...
   * **Response Code** (or negative match): you can specify one or multiple (separated by coma) HTTP response code to find string, regex or payload. For example. 300, 302, 400, ...
 
-
+<br/>
 
 ![GitHub Logo9](https://github.com/wagiro/BurpBounty/blob/master/images/9.png)
 
@@ -91,6 +95,7 @@ You can choose four options:
 
 In **Max Redirections** you can set the maximum redirects you want follow.
 
+<br/>
 
 ### Issue
 * In this section you can specify the issue that will be show if the condition match with the options specified.
@@ -111,6 +116,8 @@ Optative fields:
 * Remediation Detail.
 * Remediation Background.
 
+<br/>
+
 ### Tags
 * In this section you can specify the tags for organize your profiles by projects, vulnerabilities types, frameworks, etc.
 
@@ -120,6 +127,7 @@ Optative fields:
 * **Remove**: Remove Tag for current profile.
 * **Add**: Add Tag for current profile.
 
+<br/>
 
 ## Profiles Manager
 
@@ -129,6 +137,7 @@ In this section you can manage the profiles,filter by tag, enable, disable or re
 
 The profiles are separated by scanner type: Active profiles, Passive Response profiles and Passive Request profiles.
 
+<br/>
 
 ## Tags Manager
 
@@ -141,12 +150,14 @@ In this section you can specify the tags for organize your profiles by projects,
 * **Delete tag for all profiles**: Delete the selected tag in the all profiles.
 
 
+<br/>
 
 
 ## Examples of vulnerabilities that you can found
 
 So, the vulnerabilities identified, from which you can make personalized improvements are:
 
+<br/>
 
 ### Active Scan:
 
@@ -165,6 +176,7 @@ So, the vulnerabilities identified, from which you can make personalized improve
 * SSI Injection
 * XPath Injection
 * etc
+
 
 ## Passive Response Scan
 
