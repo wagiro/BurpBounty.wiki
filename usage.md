@@ -23,7 +23,6 @@
 
 
 ### Payloads
-#### Payloads Sets
 
 ![GitHub Logo3](https://github.com/wagiro/BurpBounty/blob/master/images/3.png)
 
@@ -32,14 +31,14 @@
 * You can use BurpCollaborator in your payloads through "{BC}" token:  ping -c 2 {BC}
 * You can link a payload to a txt file using the load button. When the txt file is updated, the payloads will be updated automatically.
 
-#### Payloads Options
+
 ![GitHub Logo4](https://github.com/wagiro/BurpBounty/blob/master/images/4.png)
 
 * Choose if you want replace or append the payload for original request.
 * Choose if you want replace any string from payload sets.
 * Choose the space character encoding. By default is "+".
 
-#### Payloads Encoding
+
 ![GitHub Logo5](https://github.com/wagiro/BurpBounty/blob/master/images/5.png)
 
 * You can choos multiple Enocders. For example, if you want encode the string alert(1), many times (in descendent order):
@@ -54,12 +53,12 @@
 
 
 ### Grep
-#### Grep Sets
+
 ![GitHub Logo6](https://github.com/wagiro/BurpBounty/blob/master/images/6.png)
 
 * For each payload response, each string, regex or payload (depending of you choose) will be searched with the specific Grep Options.
 
-#### Match Type:
+
 ![GitHub Logo7](https://github.com/wagiro/BurpBounty/blob/master/images/7.png)
 
   * **Simple String**: search for a simple string or strings.
@@ -69,7 +68,7 @@
 * **Timeout equal or more than**: You get an issue if the request delay your specified seconds or more.
 * **Content Length difference**: You get an issue if the request content length differs your specified bytes.
 
-#### Grep Options:
+
 ![GitHub Logo8](https://github.com/wagiro/BurpBounty/blob/master/images/8.png)
 
   * **Negative match**: if you want find if string, regex or payload is not present in response.
@@ -80,7 +79,7 @@
   * **Response Code** (or negative match): you can specify one or multiple (separated by coma) HTTP response code to find string, regex or payload. For example. 300, 302, 400, ...
 
 
-### Redirections
+
 ![GitHub Logo9](https://github.com/wagiro/BurpBounty/blob/master/images/9.png)
 
 You can choose four options:
@@ -113,8 +112,6 @@ Optative fields:
 
 ### Tags
 * In this section you can specify the tags for organize your profiles by projects, vulnerabilities types, frameworks, etc.
-
-#### Set Tags
 
 ![GitHub Logo12](https://github.com/wagiro/BurpBounty/blob/master/images/12.png)
 
