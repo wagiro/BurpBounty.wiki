@@ -21,6 +21,7 @@
 * **Author**: You can put your twitter nickname.
 * **Scanner**: Choose the scanner type for your profile.
 
+<br/>
 
 ### Payloads
 
@@ -31,14 +32,14 @@
 * You can use BurpCollaborator in your payloads through "{BC}" token:  ping -c 2 {BC}
 * You can link a payload to a txt file using the load button. When the txt file is updated, the payloads will be updated automatically.
 
-
+<br/>
 ![GitHub Logo4](https://github.com/wagiro/BurpBounty/blob/master/images/4.png)
 
 * Choose if you want replace or append the payload for original request.
 * Choose if you want replace any string from payload sets.
 * Choose the space character encoding. By default is "+".
 
-
+<br/>
 ![GitHub Logo5](https://github.com/wagiro/BurpBounty/blob/master/images/5.png)
 
 * You can choos multiple Enocders. For example, if you want encode the string alert(1), many times (in descendent order):
