@@ -1,6 +1,6 @@
 # BurpBounty Usage:
 
-## Config section
+## Config section 
 
 ![GitHub Logo1](https://github.com/wagiro/BurpBounty/blob/master/images/1.png)
  
