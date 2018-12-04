@@ -70,7 +70,7 @@
   * **Payload**: search for payloads sended.
   * **Payload without encode**: if you encode the payload, and you want find for original payload, you should choose this.
 * **Timeout equal or more than**: You get an issue if the request delay your specified seconds or more.
-* **Content Length difference**: You get an issue if the request content length differs your specified bytes.
+* **Content Length difference**: This option compare the content-length of the original request, with the content-length of the payload requests. You get an issue if the request content length differs your specified bytes.
 
 <br/>
 
