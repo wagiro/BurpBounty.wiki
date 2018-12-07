@@ -6,7 +6,7 @@
  
 * **Profiles reload**: Reload the profiles directory, for example, when you add new external profile to directory.
 * **Profiles Directory**: Choose the profiles directory path.
-* **Collaborator is off**: Start Burp Collaborator thread for interact with it through {BC} payloads. 
+* **Collaborator is off**: Start Burp Collaborator thread for interact with it through {BC} payloads.The thread search interactions every ten seconds.
 
 <br/>
 
