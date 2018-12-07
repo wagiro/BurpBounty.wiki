@@ -163,7 +163,10 @@ So, the vulnerabilities identified, from which you can make personalized improve
 
 * XSS reflected and Stored
 * SQL Injection error based
+* Blind SQL injection
+* Blind SQL injection time-based
 * XXE
+* Blind XXE
 * Command injection
 * Blind command injection
 * Open Redirect
@@ -171,7 +174,6 @@ So, the vulnerabilities identified, from which you can make personalized improve
 * Remote File Inclusion
 * Path Traversal
 * LDAP Injection
-* ORM Injection
 * XML Injection
 * SSI Injection
 * XPath Injection
