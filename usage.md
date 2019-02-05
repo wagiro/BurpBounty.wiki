@@ -28,23 +28,34 @@
 ![GitHub Logo3](https://github.com/wagiro/BurpBounty/blob/master/images/3.png)
 
 * You can add many payloads as you want.
-* Each payload of this secction will be sent at each entry point (Insertion points provided by the burp api).
+* Each payload of this section will be sent at each entry point (Insertion points provided by the burp api).
 * You can use BurpCollaborator in your payloads through "{BC}" token:  ping -c 2 {BC}
-* You can link a payload to a txt file using the load button. When the txt file is updated, the payloads will be updated automatically.
+* You can link a payload to txt file using the load button. When the txt file is updated, the payloads will be updated automatically.
 
 <br/>
 
-![GitHub Logo4](https://github.com/wagiro/BurpBounty/blob/master/images/4.png)
+![GitHub PayloadOptions](https://github.com/wagiro/BurpBounty/blob/master/images/Payloadoptions.png)
 
 * Choose if you want replace or append the payload for original request.
-* Choose if you want replace any string from payload sets.
-* Choose the space character encoding. By default is "+".
+
+<br/>
+
+
+![GitHub Headers](https://github.com/wagiro/BurpBounty/blob/master/images/Headers.png)
+
+* **Add**: Add new match and replace item.
+* **Remove**: Remove a match and replace item.
+* **Item**: You can choose between replace string or regex only in "Payload" or in entire "Request".
+* **Match**: Set string or regex to match or leave blank to add a new header.
+* **Replace**: Set string for replace the matched value or leave blank to remove a matched header
+* **Type**: You can choose between replace string or regex type.
+* **Comment**: You can put any description for match and replace item.
 
 <br/>
 
 ![GitHub Logo5](https://github.com/wagiro/BurpBounty/blob/master/images/5.png)
 
-* You can choos multiple Enocders. For example, if you want encode the string alert(1), many times (in descendent order):
+* You can choose multiple Encoders. For example, if you want encode the string alert(1), many times (in descendent order):
   1. **Plain text**: alert(1)
   2. **HTML-encode all characters**: &#x61\;&#x6c\;&#x65\;&#x72\;&#x74\;&#x28\;&#x31\;&#x29\;
   3. **URL-encode all characters**: %26%23%78%36%31%3b%26%23%78%36%63%3b%26%23%78%36%35%3b%26%23%78%37%32%3b%26%23%78%37%34%3b%26%23%78%32%38%3b%26%23%78%33%31%3b%26%23%78%32%39%3b
@@ -57,12 +68,6 @@
 
 ### Grep
 
-![GitHub Logo6](https://github.com/wagiro/BurpBounty/blob/master/images/6.png)
-
-* For each payload response, each string, regex or payload (depending of you choose) will be searched with the specific Grep Options.
-
-<br/>
-
 ![GitHub Logo7](https://github.com/wagiro/BurpBounty/blob/master/images/7.png)
 
   * **Simple String**: search for a simple string or strings.
@@ -71,6 +76,12 @@
   * **Payload without encode**: if you encode the payload, and you want find for original payload, you should choose this.
 * **Timeout equal or more than**: You get an issue if the request delay your specified seconds or more.
 * **Content Length difference**: This option compare the content-length of the original request, with the content-length of the payload requests. You get an issue if the request content length differs your specified bytes.
+
+<br/>
+
+![GitHub Logo6](https://github.com/wagiro/BurpBounty/blob/master/images/6.png)
+
+* For each payload response, each string, regex or payload (depending of you choose) will be searched with the specific Grep Options.
 
 <br/>
 
@@ -133,7 +144,7 @@ Optative fields:
 
 ![GitHub Logo13](https://github.com/wagiro/BurpBounty/blob/master/images/13.png)
 
-In this section you can manage the profiles,filter by tag, enable, disable or remove one or any of them.
+In this section you can manage the profiles, filter by tag, enable, disable or remove one or any of them.
 
 The profiles are separated by scanner type: Active profiles, Passive Response profiles and Passive Request profiles.
 
