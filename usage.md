@@ -6,7 +6,7 @@
  
 * **Profiles reload**: Reload the profiles directory, for example, when you add new external profile to directory.
 * **Profiles Directory**: Choose the profiles directory path.
-* **Collaborator is off**: Start Burp Collaborator thread for interact with it through {BC} payloads.The thread search interactions every ten seconds.
+* **Burp Collaborator**: Now, Burp Collaborator thread will start automatically. For interact with Burp Collaborator you can put "{BC}" token in your payloads. This token will be replace for one burp collaborator host, and the thread will be searched interactions with it every ten seconds.
 
 <br/>
 
