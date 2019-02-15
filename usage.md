@@ -40,7 +40,7 @@
 **Payload Options**
 * * * 
 <br/>
-![GitHub PayloadOptions](https://github.com/wagiro/BurpBounty/blob/master/images/PayloadOptions.png)
+![GitHub PayloadOptions](https://github.com/wagiro/BurpBounty/blob/master/images/Payloadoptions.png)
 
 * Choose if you want replace or append the payload for original request.
 * If you set true the "Path Discovery" checkbox, new insertion points will be added. For example in the request:
