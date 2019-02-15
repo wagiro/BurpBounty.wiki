@@ -115,7 +115,7 @@ Then, if you put in payload /assets../static/app.js, the one new request are:
 
 **Match Type**
 * * * 
-![GitHub Logo7](https://github.com/wagiro/BurpBounty/blob/master/images/7.png)
+![GitHub Logo7](https://github.com/wagiro/BurpBounty/blob/master/images/MatchType.png)
 
   * **Simple String**: search for a simple string or strings.
   * **Regex**: search for regular expression.
@@ -123,6 +123,8 @@ Then, if you put in payload /assets../static/app.js, the one new request are:
   * **Payload without encode**: if you encode the payload, and you want find for original payload, you should choose this.
 * **Timeout equal or more than**: You get an issue if the request delay your specified seconds or more.
 * **Content Length difference**: This option compare the content-length of the original request, with the content-length of the payload requests. You get an issue if the request content length differs your specified bytes.
+* **Variations**: if you find variations between the base response and the payloads responses. If you get the variations that you have marked in the attributes, you will get an issue.
+* **Invariations**: if you find invariations between the base response and the payloads responses. If you get the invariations that you have marked in the attributes, you will get an issue.
 
 <br/>
 
@@ -166,23 +168,34 @@ In **Max Redirections** you can set the maximum redirects you want follow.
 **Issue Properties**
 * * * 
 
-* In this section you can specify the issue that will be show if the condition match with the options specified.
+In this section you can specify the issue that will be show if the condition match with the options specified.
 
 ![GitHub Logo10](https://github.com/wagiro/BurpBounty/blob/master/images/10.png)
 
-Obligatory fields:
+**Obligatory fields:**
 * Issue Name.
 * Severity.
 * Confidence.
 
+<br/>
 
 ![GitHub Logo11](https://github.com/wagiro/BurpBounty/blob/master/images/11.png)
 
-Optative fields:
+<br/>
+
+* You can add the grep string or regex and the payloads to issue details through \<grep\> tag for replace by greps, or \<payload\> tag for replace by payloads.
+
+<br>
+
+**Optative fields:**
+***
+
 * Issue Detail.
 * Issue Background.
 * Remediation Detail.
 * Remediation Background.
+
+
 
 <br/>
 
