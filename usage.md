@@ -23,7 +23,10 @@
 
 <br/>
 
-### Payloads
+## Request
+
+**Payload Sets**
+* * *
 
 ![GitHub Logo3](https://github.com/wagiro/BurpBounty/blob/master/images/3.png)
 
@@ -34,12 +37,52 @@
 
 <br/>
 
-![GitHub PayloadOptions](https://github.com/wagiro/BurpBounty/blob/master/images/Payloadoptions.png)
+**Payload Options**
+* * * 
+<br/>
+![GitHub PayloadOptions](https://github.com/wagiro/BurpBounty/blob/master/images/PayloadOptions.png)
 
 * Choose if you want replace or append the payload for original request.
+* If you set true the "Path Discovery" checkbox, new insertion points will be added. For example in the request:
+```
+GET /dir1/dir2/file.php?param=value HTTP/1.1
+```
+Generate three new insertion points:
+```
+1- GET {HERE} HTTP/1.1
+2- GET /dir1{HERE} HTTP/1.1
+3- GET /dir1/dir2{HERE} HTTP/1.1
+```
+Then, if you put in payload /.git/HEAD, the three new request are:
+```
+1- GET /.git/HEAD HTTP/1.1
+2- GET /dir1/.git/HEAD HTTP/1.1
+3- GET /dir1/dir2/.git/HEAD HTTP/1.1
+```
+without param=value.
+
+
+Another example, in request:
+
+```
+GET / HTTP/1.1
+```
+Generate one new insertion point:
+```
+1- GET {HERE} HTTP/1.1
+```
+Then, if you put in payload /assets../static/app.js, the one new request are:
+```
+1- GET /assets../static/app.js HTTP/1.1
+
+```
+
+
 
 <br/>
 
+**Match and Replace**
+* * * 
 
 ![GitHub Headers](https://github.com/wagiro/BurpBounty/blob/master/images/Headers.png)
 
@@ -53,6 +96,8 @@
 
 <br/>
 
+**Payload Encoding**
+* * * 
 ![GitHub Logo5](https://github.com/wagiro/BurpBounty/blob/master/images/5.png)
 
 * You can choose multiple Encoders. For example, if you want encode the string alert(1), many times (in descendent order):
@@ -66,8 +111,10 @@
 
 <br/>
 
-### Grep
+## Response
 
+**Match Type**
+* * * 
 ![GitHub Logo7](https://github.com/wagiro/BurpBounty/blob/master/images/7.png)
 
   * **Simple String**: search for a simple string or strings.
@@ -79,12 +126,16 @@
 
 <br/>
 
+**Grep Sets**
+* * * 
 ![GitHub Logo6](https://github.com/wagiro/BurpBounty/blob/master/images/6.png)
 
 * For each payload response, each string, regex or payload (depending of you choose) will be searched with the specific Grep Options.
 
 <br/>
 
+**Grep Options**
+* * * 
 ![GitHub Logo8](https://github.com/wagiro/BurpBounty/blob/master/images/8.png)
 
   * **Negative match**: if you want find if string, regex or payload is not present in response.
@@ -96,6 +147,8 @@
 
 <br/>
 
+**Redirections**
+* * * 
 ![GitHub Logo9](https://github.com/wagiro/BurpBounty/blob/master/images/9.png)
 
 You can choose four options:
@@ -108,7 +161,11 @@ In **Max Redirections** you can set the maximum redirects you want follow.
 
 <br/>
 
-### Issue
+## Issue
+
+**Issue Properties**
+* * * 
+
 * In this section you can specify the issue that will be show if the condition match with the options specified.
 
 ![GitHub Logo10](https://github.com/wagiro/BurpBounty/blob/master/images/10.png)
@@ -129,8 +186,13 @@ Optative fields:
 
 <br/>
 
-### Tags
+## Tags
+
 * In this section you can specify the tags for organize your profiles by projects, vulnerabilities types, frameworks, etc.
+<br/>
+
+**Set Tags**
+* * * 
 
 ![GitHub Logo12](https://github.com/wagiro/BurpBounty/blob/master/images/12.png)
 
@@ -178,7 +240,12 @@ So, the vulnerabilities identified, from which you can make personalized improve
 * Blind SQL injection time-based
 * XXE
 * Blind XXE
+* SSRF
+* CRLF
+* Information disclosure
+* Nginx off-by-slash vulnerability - From Orange Tsai
 * Command injection
+* Web cache poisoning
 * Blind command injection
 * Open Redirect
 * Local File Inclusion
@@ -195,6 +262,7 @@ So, the vulnerabilities identified, from which you can make personalized improve
 
 * Security Headers
 * Cookies attributes
+* Endpoints extract
 * Software versions
 * Error strings
 * In general any string or regular expression in the response.
