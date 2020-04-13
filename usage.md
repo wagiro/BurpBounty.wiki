@@ -95,6 +95,9 @@ Then, if you put in payload /assets../static/app.js, the one new request are:
 * **Type**: You can choose between replace string or regex type.
 * **Comment**: You can put any description for match and replace item.
 
+* Tokens {BC} will be replaced by burpcollaborator host.
+* Tokens {PAYLOAD} will be replace by your payloads.
+
 <br/>
 
 **Payload Encoding**
